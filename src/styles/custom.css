@@ -3,6 +3,11 @@
     --sl-nav-height: 4rem;
     --sl-color-text-accent: #f7ca75;
 }
+.icon-block {
+    display: inline-block;
+    margin-left: .3rem;
+    margin-right: .3rem;
+}
 :root[data-theme="light"] {
     --sl-color-text-accent: #e7a72f;
 }
