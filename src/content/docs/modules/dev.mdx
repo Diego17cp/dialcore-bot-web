@@ -1,0 +1,44 @@
+---
+title: Dev Module
+description: Access GitHub data for developers, including profiles, repositories, and activity stats directly in Discord.
+---
+
+import { Card, CardGrid, Icon } from '@astrojs/starlight/components';
+
+The Dev Module is tailored for developers, allowing you to fetch and display information from GitHub profiles, repositories, and activity stats right in your Discord server.
+
+## Overview
+
+This module integrates with GitHub to provide quick access to developer data, helping you explore profiles, repos, and performance metrics without leaving Discord.
+
+### Key Features
+
+<CardGrid>
+    <Card title="Profile" icon="github">
+        View a user's GitHub profile info, including avatar, bio, stats like repositories, followers, and following, plus a link to their GitHub profile.
+    </Card>
+    <Card title="Repo" icon="document">
+        Search for a specific repository by user and name. Get details like stars, forks, primary language, and more.
+    </Card>
+    <Card title="Repos" icon="list-format">
+        List the top repositories of a user, showing their most popular or recent projects.
+    </Card>
+    <Card title="Stats" icon="rocket">
+        Get a comprehensive score based on activity, top languages used, commits, and active days in the last 90 days.
+    </Card>
+</CardGrid>
+
+## Commands
+
+- `/github profile <username>`: Display profile info for a GitHub user.
+- `/github repo <username> <repo>`: Show details for a specific repository.
+- `/github repos <username>`: List top repositories for a user.
+- `/github stats <username>`: Provide activity stats and score for a user.
+
+## Tips
+
+- Use this module to showcase your GitHub projects or check out others' work.
+- Stats are calculated based on recent activity for accurate insights.
+- Ensure usernames are correct to avoid errors.
+
+For more help, use `/help` or visit our [Discord Community](#).

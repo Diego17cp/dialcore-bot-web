@@ -1,0 +1,48 @@
+---
+title: Todo Tasks Module
+description: Manage your short-term tasks efficiently with add, list, complete, edit, and delete options directly in Discord.
+---
+
+import { Card, CardGrid, Icon } from '@astrojs/starlight/components';
+
+The Todo Tasks Module is a classic task manager designed for quick and easy organization of short-term tasks. Keep track of what you need to do, mark items as complete, and stay productive without leaving Discord.
+
+## Overview
+
+This module allows you to add tasks, view your list, complete them, edit details, or delete them as needed. It's perfect for daily to-dos and quick reminders.
+
+### Key Features
+
+<CardGrid>
+    <Card title="Add Tasks" icon="pen">
+        Create new tasks quickly with a simple command. Specify the task description to get started.
+    </Card>
+    <Card title="View List" icon="list-format">
+        See all your active tasks in an organized list, with IDs for easy reference.
+    </Card>
+    <Card title="Complete Tasks" icon="approve-check">
+        Mark tasks as done to remove them from your list and track progress.
+    </Card>
+    <Card title="Edit Tasks" icon="pencil">
+        Update task descriptions if details change or you need to refine them.
+    </Card>
+    <Card title="Delete Tasks" icon="error">
+        Remove tasks that are no longer relevant or were added by mistake.
+    </Card>
+</CardGrid>
+
+## Commands
+
+- `/todo add <task>`: Add a new task to your list.
+- `/todo list`: Display all your current tasks.
+- `/todo complete <id>`: Mark a task as completed by its ID.
+- `/todo edit <id> <new task>`: Update the description of a task.
+- `/todo delete <id>`: Remove a task from your list.
+
+## Tips
+
+- Use short, clear descriptions for tasks to stay organized.
+- Combine with the Pomodoro module to focus on specific tasks.
+- Tasks are private to you by default, but can be shared in channels if needed.
+
+For more help, use `/help` or visit our [Discord Community](https://discord.gg/yourinvite).
