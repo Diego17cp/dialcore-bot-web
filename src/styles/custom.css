@@ -1,0 +1,14 @@
+:root {
+    --sl-font: 'Onest', sans-serif;
+    --sl-nav-height: 4rem;
+    --sl-color-text-accent: #f7ca75;
+}
+:root[data-theme="light"] {
+    --sl-color-text-accent: #e7a72f;
+}
+
+@media (min-width: 50em) {
+    :root {
+        --sl-nav-height: 5.8rem;
+    }
+}
