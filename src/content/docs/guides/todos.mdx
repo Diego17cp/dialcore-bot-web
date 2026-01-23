@@ -1,0 +1,41 @@
+---
+title: Todo Tasks Guide
+description: Step-by-step guide to managing your to-do tasks with Dialcore Bot.
+---
+
+import { Card, CardGrid, Icon, Aside, Badge } from '@astrojs/starlight/components';
+
+This guide walks you through managing your to-do tasks using the Todo Tasks Module.
+
+## Section 1: Creating a Todo Task
+
+To create a todo task, use `/todo add <title>` <Badge variant="danger" text='Required' /> `<description>`.
+
+- **&lt;title&gt;**: The title of the task.
+- **&lt;description&gt;**: Optional description.
+
+This returns an embed with the task info and its ID, which is important for updating or deleting.
+
+## Section 2: Updating a Todo Task
+
+To update a todo task, use `/todo update <id>` <Badge variant="danger" text='Required' />.
+
+- **&lt;id&gt;**: The ID of the task to update.
+
+## Section 3: Deleting a Todo Task
+
+To delete a todo task, use `/todo delete <id>` <Badge variant="danger" text='Required' />.
+
+- **&lt;id&gt;**: The ID of the task to delete.
+
+## Section 4: Searching a Todo Task
+
+To search for todo tasks, use `/todo search <search_term>`.
+
+- **&lt;search_term&gt;**: Optional search term. If not provided, returns all your tasks; otherwise, returns tasks related to the search.
+
+## Section 5: Completing a Task
+
+To complete a task, use `/todo complete <id>` <Badge variant="danger" text='Required' />.
+
+- **&lt;id&gt;**: The ID of the task to complete.

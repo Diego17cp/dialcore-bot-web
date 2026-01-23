@@ -1,0 +1,41 @@
+---
+title: Dev Guide
+description: Step-by-step guide to using the Dev Module for GitHub data in Discord.
+---
+
+import { Card, CardGrid, Icon, Aside, Badge } from '@astrojs/starlight/components';
+
+This guide walks you through using the Dev Module to fetch and display GitHub information directly in Discord.
+
+## Section 1: Dev Profiles
+
+To get a GitHub profile, use `/dev profile <github_username>` <Badge variant="danger" text='Required' />.
+
+- **&lt;github_username&gt;**: The GitHub username.
+
+This returns an embed with profile stats and relevant information from GitHub in Discord.
+
+## Section 2: Repos Info by User
+
+To list a user's repos, use `/dev repos <github_username>` <Badge variant="danger" text='Required' />.
+
+- **&lt;github_username&gt;**: The GitHub username.
+
+This fetches the user's repositories, sorted alphabetically, with name and description wrapped in a link to the repository on GitHub.
+
+## Section 3: Searching a Specific Repository
+
+To get info on a specific repo, use `/dev repo <github_username>` <Badge variant="danger" text='Required' /> `<repo_name>` <Badge variant="danger" text='Required' />.
+
+- **&lt;github_username&gt;**: The GitHub username.
+- **&lt;repo_name&gt;**: The repository name.
+
+This returns details like the GitHub URL, programming language, and stats such as stars and forks.
+
+## Section 4: Stats of a User
+
+To view user stats, use `/dev stats <github_username>` <Badge variant="danger" text='Required' />.
+
+- **&lt;github_username&gt;**: The GitHub username.
+
+This provides an embed with stats including an internally calculated score, top programming languages in bar format with percentages, commits, and activity in the last 90 days (approximate).

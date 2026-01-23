@@ -1,0 +1,22 @@
+---
+title: Pomodoro Guide
+description: Step-by-step guide to using the Pomodoro Module for focused work sessions.
+---
+
+import { Card, CardGrid, Icon, Aside, Badge } from '@astrojs/starlight/components';
+
+This guide walks you through using the Pomodoro Module to implement the Pomodoro Technique for better focus and productivity.
+
+## Section 1: Starting a Pomodoro
+
+To start a Pomodoro session, use the command `/pomodoro start <duration_in_minutes>` <Badge variant="danger" text='Required' />.
+
+- **&lt;duration_in_minutes&gt;**: The duration in minutes (must be a number, e.g., 25).
+
+This creates a Pomodoro session for you to focus on your desired activity for the specified time. Once the time is up, you'll receive a DM notifying you that the Pomodoro has ended.
+
+## Section 2: Stopping a Pomodoro
+
+To interrupt an active Pomodoro, use `/pomodoro stop`.
+
+This stops your current Pomodoro session abruptly for any reason, allowing you to start a new one if desired.
