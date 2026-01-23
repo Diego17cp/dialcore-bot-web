@@ -1,0 +1,59 @@
+---
+title: Working with Topics in the Learning Module
+description: Step-by-step guide to creating, updating, deleting, and listing topics in Dialcore Bot's Learning Module.
+---
+
+import { Card, CardGrid, Icon, Aside, Badge } from '@astrojs/starlight/components';
+
+This guide walks you through managing topics in the Learning Module. Topics are the foundation for organizing your learning content hierarchically.
+
+## Section 1: Adding a Topic
+
+To add a topic, use the command `/learn topic add <title>` <Badge variant="danger" text='Required' /> `<description> <global>`.
+
+- **&lt;title&gt;**: The name of your topic (e.g., "React Basics").
+- **&lt;description&gt;**: Optional description for more details.
+- **&lt;global&gt;**: A flag to set the scope. If true, the topic is global (accessible everywhere).
+
+<Aside type="caution">
+  There are three scope levels:
+  - **Global**: Only bot developers can create these.
+  - **Server**: Accessible only in the server where created.
+  - **Personal**: Accessible anywhere, including DMs, for you only.
+</Aside>
+
+When created, the topic is automatically saved with its scope. You'll receive an embed showing the slug (important for searching), scope, and additional info.
+
+## Section 2: Viewing a Topic
+
+To view a topic's details, use `/learn topic view <slug>` <Badge variant="danger" text='Required' />.
+
+This returns an embed with info about the topic and all associated sections.
+
+## Section 3: Updating a Topic
+
+To update a topic, use `/learn topic update <slug>` <Badge variant="danger" text='Required' /> `<title> <description>`.
+
+- **&lt;slug&gt;**: The unique identifier to find the topic.
+- **&lt;title&gt;**: New title (optional).
+- **&lt;description&gt;**: New description (optional).
+
+<Aside type="note">
+  When updating, the slug does NOT change to maintain data integrity and accessibility.
+</Aside>
+
+## Section 4: Deleting a Topic
+
+To delete a topic, use `/learn topic delete <slug>` <Badge variant="danger" text='Required' />.
+
+This permanently removes the topic and makes it inaccessible.
+
+## Section 5: Listing Topics
+
+To list topics related to you, use `/learn topic list <scope>` (optional).
+
+- **&lt;scope&gt;**: Options: all (default), global, server, user.
+  - If not in a server, you can't use "server" scope.
+  - "User" scope works anywhere and shows your personal topics.
+
+You'll receive an embed with the slug and title of your topics.

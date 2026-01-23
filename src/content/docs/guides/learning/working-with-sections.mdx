@@ -1,0 +1,54 @@
+---
+title: Working with Sections in the Learning Module
+description: Step-by-step guide to creating, updating, deleting, listing, and viewing sections in Dialcore Bot's Learning Module.
+---
+
+import { Card, CardGrid, Icon, Aside, Badge } from '@astrojs/starlight/components';
+
+This guide walks you through managing sections in the Learning Module. Sections help subdivide topics into logical categories.
+
+## Section 1: Adding a Section
+
+To create a section, use the command `/learn section add <topic_slug>` <Badge variant="danger" text='Required' /> `<title>` <Badge variant="danger" text='Required' />.
+
+- **&lt;topic_slug&gt;**: The slug of the topic to add the section to.
+- **&lt;title&gt;**: The name of the section (e.g., "Hooks").
+
+You'll receive an embed with the slug and additional info.
+
+## Section 2: Updating a Section
+
+To update a section, use `/learn section update <topic_slug>` <Badge variant="danger" text='Required' /> `<title>` (optional).
+
+- **&lt;topic_slug&gt;**: The slug of the topic.
+- **&lt;title&gt;**: New title for the section.
+
+<Aside type="note">
+  Unlike topics, updating a section DOES change the slug.
+</Aside>
+
+## Section 3: Deleting a Section
+
+To delete a section, use `/learn section delete <topic_slug>` <Badge variant="danger" text='Required' /> `<section_slug>` <Badge variant="danger" text='Required' />.
+
+- **&lt;topic_slug&gt;**: The slug of the topic.
+- **&lt;section_slug&gt;**: The slug of the section to delete.
+
+This permanently removes the section.
+
+## Section 4: Listing Sections
+
+To list sections of a topic, use `/learn section list <topic_slug>` <Badge variant="danger" text='Required' />.
+
+- **&lt;topic_slug&gt;**: The slug of the topic.
+
+You'll receive an embed with the sections of that topic.
+
+## Section 5: Viewing a Section
+
+To view a specific section, use `/learn section view <topic_slug>` <Badge variant="danger" text='Required' /> `<section_slug>` <Badge variant="danger" text='Required' />.
+
+- **&lt;topic_slug&gt;**: The slug of the topic.
+- **&lt;section_slug&gt;**: The slug of the section.
+
+This returns the pages belonging to this section and additional info.

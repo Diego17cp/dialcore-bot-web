@@ -1,0 +1,25 @@
+---
+title: Working with Reviews in the Learning Module
+description: Step-by-step guide to rating pages and managing review reminders in Dialcore Bot's Learning Module.
+---
+
+import { Card, CardGrid, Icon, Aside, Badge } from '@astrojs/starlight/components';
+
+This guide walks you through managing reviews in the Learning Module. Reviews help reinforce learning by rating pages and receiving reminders for low-scoring content.
+
+## Section 1: Rating a Page
+
+To rate a page, use the command `/learn review rate <topic_slug>` <Badge variant="danger" text='Required' /> `<section_slug>` <Badge variant="danger" text='Required' /> `<page_slug>` <Badge variant="danger" text='Required' /> `<rating>` <Badge variant="danger" text='Required' />.
+
+- **&lt;topic_slug&gt;**: The slug of the topic.
+- **&lt;section_slug&gt;**: The slug of the section.
+- **&lt;page_slug&gt;**: The slug of the page.
+- **&lt;rating&gt;**: A score from 1-5 based on your understanding (1 = poor, 5 = excellent).
+
+This finds the page and rates it based on your learning. Depending on your score, you'll receive periodic reminders to review and re-rate the page.
+
+## Section 2: Viewing Next Reviews
+
+To find your pending reviews, use `/learn review next`.
+
+This lists the reviews you have pending, so you can check what you need to study and review. Proceed to review, improve your learning, and re-rate.

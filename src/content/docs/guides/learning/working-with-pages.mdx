@@ -1,0 +1,47 @@
+---
+title: Working with Pages in the Learning Module
+description: Step-by-step guide to creating, updating, deleting, listing, and reading pages in Dialcore Bot's Learning Module.
+---
+
+import { Card, CardGrid, Icon, Aside, Badge } from '@astrojs/starlight/components';
+
+This guide walks you through managing pages in the Learning Module. Pages are the smallest units for detailed notes and entries within sections.
+
+## Section 1: Adding a Page
+
+To add a page, use the command `/learn page add <topic_slug>` <Badge variant="danger" text='Required' /> `<section_slug>` <Badge variant="danger" text='Required' /> `<title> <content>` <Badge variant="danger" text='Required' /> `<emphasis> (optional)`.
+
+- **&lt;topic_slug&gt;**: The slug of the topic.
+- **&lt;section_slug&gt;**: The slug of the section.
+- **&lt;title&gt;**: The name of the page (e.g., "useState").
+- **&lt;content&gt;**: Detailed content or notes.
+
+You'll receive an embed with the slug and additional info.
+
+## Section 2: Updating a Page
+
+To update a page, use `/learn page update <topic_slug>` <Badge variant="danger" text='Required' /> `<section_slug>` <Badge variant="danger" text='Required' /> `<page_slug>` <Badge variant="danger" text='Required' /> `<title> <content> <emphasis>` (optional).
+
+- **&lt;page_slug&gt;**: The slug of the page to update.
+
+<Aside type="note">
+  Updating a page DOES change the slug.
+</Aside>
+
+## Section 3: Deleting a Page
+
+To delete a page, use `/learn page delete <topic_slug>` <Badge variant="danger" text='Required' /> `<section_slug>` <Badge variant="danger" text='Required' /> `<page_slug>` <Badge variant="danger" text='Required' />.
+
+This permanently removes the page.
+
+## Section 4: Listing Pages
+
+To list pages in a section, use `/learn page list <topic_slug>` <Badge variant="danger" text='Required' /> `<section_slug>` <Badge variant="danger" text='Required' />.
+
+You'll receive an embed with the pages in that section.
+
+## Section 5: Reading a Page
+
+To read a specific page, use `/learn page read <topic_slug>` <Badge variant="danger" text='Required' /> `<section_slug>` <Badge variant="danger" text='Required' /> `<page_slug>` <Badge variant="danger" text='Required' />.
+
+This displays the content of the page and additional info.
